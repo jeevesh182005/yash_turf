@@ -1,0 +1,21 @@
+{
+  "name": "Yash Turf",
+  "short_name": "Yash Turf",
+  "description": "Premium cricket turf booking in Kakkalur, Tiruvallur.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06090a",
+  "theme_color": "#06090a",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
